@@ -15,7 +15,7 @@ class _CartScreenState extends State<CartScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text('My Cart'),
+        title: Text('My Cart Screen'),
         actions: [
           IconButton(
             onPressed: () {
